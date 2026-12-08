@@ -193,7 +193,7 @@ Por ejemplo, agrega una breve descripción del sistema en la siguiente sección:
 
 Escribe aquí una descripción breve del sistema:
 
-> Respuesta del estudiante: ...
+> El sistema calcula cuánto paga cada cliente por un producto. Los estudiantes tienen un 15 % de descuento y los demás pagan el precio original.
 
 Luego realice un commit:
 
