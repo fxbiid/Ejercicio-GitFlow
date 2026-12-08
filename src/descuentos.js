@@ -5,4 +5,15 @@ function calcularTotal(precio, descuento) {
   return precio - descuento;
 }
 
-module.exports = { calcularTotal };
+
+
+function calcularPrecioFinal(precio, tipoCliente){
+  if(tipoCliente == "estudiante"){
+    const precioConDescuento= precio - (precio* 0.15);
+    return precioConDescuento;
+  }
+  return precio;
+
+}
+
+module.exports = { calcularTotal, calcularPrecioFinal };
